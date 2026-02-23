@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto/static/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Roboto-light";
+    src: url(../fonts/Roboto/static/Roboto-Light.ttf);
+}

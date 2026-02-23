@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" sizes="96x96"/>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <img src="images/Logo@2x.png" alt="" class="logo">
+    <div class="header">
+        <h1 class="title">Interested in our business pricing?</h1>
+        <h3 class="info">Fill out the form to view details and we'll contact you as soon as possible.</h3>
+    </div>
+    <main class="main">
+    <form action="" id="formulario">
+        <div class="formulario-item">
+            <label for="firstname">Name</label>
+            <input type="text" name="firstname" id="firstname" placeholder="Ingrese su nombre" value="Ethan Johnson" />
+        </div>
+        
+        <div class="formulario-item">
+            <label for="email">Company Email</label>
+            <input type="email" name="email" id="email" placeholder="Ingrese su correo" value="ethan@johnson.com"/>
+        </div>
+
+        <div class="formulario-item">
+            <label for="size">Company size</label>
+            <select name="size" id="size">
+                <option value="opcion1">50-100 employees</option>
+                <option value="opcion2">101-500 employees</option>
+            </select>
+        </div>
+
+        <div class="formulario-item">
+            <label for="subject">Subject</label>
+            <select name="subject" id="subject">
+                <option value="opcion1">Building Landing pages</option>
+                <option value="opcion2">Building Business pages</option>
+            </select>
+        </div>
+
+        <div class="formulario-item full-width">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" cols="12" rows="7" >50-100 employees</textarea>
+        </div>
+
+        <div class="full-width">
+            <button type="submit" class="submit">Contact Sales</button>
+        </div>
+    </form>
+</main>
+</body>
+</html>
