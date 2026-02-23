@@ -22,7 +22,7 @@ En este trabajo se tiene que realizar un formulario con el texto ya predetermina
 
 ## 🔗 Enlace al proyecto
 Repositorio en GitHub: [https://github.com/Edgar0509V/Ejercicio-3.git]  
-Deploy: [LINK](http://yomidev.github.io/newsletter/)
+Deploy: [https://edgar0509v.github.io/Ejercicio-3/]
 ---
 
 ## 📝 Reflexión
